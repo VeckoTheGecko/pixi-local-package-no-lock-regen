@@ -1,0 +1,15 @@
+version: 6
+environments:
+  default:
+    channels:
+    - url: https://conda.anaconda.org/conda-forge/
+    options:
+      pypi-prerelease-mode: if-necessary-or-explicit
+    packages:
+      osx-arm64:
+      - conda: /Users/Hodgs004/coding/repos/min-reproducer/kroki-cli-0.5.1-h60d57d3_0.conda
+packages:
+- conda: /Users/Hodgs004/coding/repos/min-reproducer/kroki-cli-0.5.1-h60d57d3_0.conda
+  subdir: osx-arm64
+  license: MIT
+  timestamp: 1772804661691

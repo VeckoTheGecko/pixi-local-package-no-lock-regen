@@ -3,4 +3,4 @@ channels = ["conda-forge"]
 platforms = ["osx-arm64"]
 
 [dependencies]
-kroki-cli = "*"
+kroki-cli = {path = "./kroki-cli-0.5.1-h60d57d3_0.conda"}
